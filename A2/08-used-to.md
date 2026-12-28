@@ -42,6 +42,25 @@
 1. used to · 2. used to · 3. I didn't use to like beer. · 4. Did you use to live in Lima? · 5. used to · 6. usually · 7. did · 8. I didn't use to cook. · 9. I used to smoke. · 10. Where did you use to spend the summer?
 </details>
 
+## 💪 Más práctica
+
+11. My grandpa ___ work in a mine.
+12. I ___ like olives, but now I love them.
+13. ___ you ___ have a pet?
+14. She ___ to be a dancer.
+15. Negativa: *He used to drive.*
+16. Traduce: *Antes había un parque.*
+17. Traduce: *¿Qué solías leer?*
+18. Corrige: *I used to going out.*
+19. ¿Sigue pasando? *I used to run.*
+20. Traduce: *Normalmente desayuno fuera.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. used to · 12. didn't use to · 13. Did … use to · 14. used · 15. He didn't use to drive. · 16. There used to be a park. · 17. What did you use to read? · 18. I used to go out. · 19. No · 20. I usually have breakfast out.
+</details>
+
 ## 🗣️ Ahora tú
 Compara tu vida de niño con la actual.
 

@@ -43,6 +43,25 @@
 1. to have met · 2. sleeping · 3. being criticised · 4. to be done · 5. having seen · 6. have been stolen · 7. He seems to be working. · 8. They appear to have left. · 9. my / me · 10. I'm sorry to have woken you.
 </details>
 
+## 💪 Más práctica
+
+11. She appears ___ (leave) already.
+12. He's lucky ___ (choose) last year.
+13. ___ (finish) the work, he rested.
+14. I resent ___ (treat) like a child.
+15. They seem ___ (have) a party right now.
+16. He expects ___ (promote) soon.
+17. Transforma: *It is said that she was a model.*
+18. Corrige: *I'm sorry for not to call.*
+19. Traduce: *Odio que me interrumpan.*
+20. Traduce: *Fue el primero en llegar.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. to have left · 12. to have been chosen · 13. Having finished · 14. being treated · 15. to be having · 16. to be promoted · 17. She is said to have been a model. · 18. I'm sorry for not calling. · 19. I hate being interrupted. · 20. He was the first to arrive.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe 5 rumores con *seem* y *claim*.
 

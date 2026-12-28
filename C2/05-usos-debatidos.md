@@ -43,6 +43,25 @@
 1. implying · 2. infer · 3. affect · 4. effect · 5. Fewer · 6. disinterested · 7. historical · 8. principal · 9. compliment · 10. whom
 </details>
 
+## 💪 Más práctica
+
+11. The news had a deep ___ on her. (affect / effect)
+12. There is ___ traffic today. (fewer / less)
+13. He seemed ___ in the game, yawning. (disinterested / uninterested)
+14. The school ___ retired. (principal / principle)
+15. The wine will ___ the fish. (complement / compliment)
+16. an ___ car (economic / economical)
+17. The staff ___ of ten people. (comprise / compose)
+18. Please be ___ about it. (discreet / discrete)
+19. The person to ___ I spoke. (who / whom)
+20. Traduce: *Alguien ha olvidado su paraguas.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. effect · 12. less · 13. uninterested · 14. principal · 15. complement · 16. economical · 17. comprises · 18. discreet · 19. whom · 20. Someone has left their umbrella.
+</details>
+
 ## 🗣️ Ahora tú
 Explica cada pareja con un ejemplo propio.
 

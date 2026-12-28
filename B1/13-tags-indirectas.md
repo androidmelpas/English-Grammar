@@ -40,6 +40,25 @@ Afirmativa → tag negativa; negativa → tag positiva, con el mismo auxiliar.
 1. isn't he · 2. did you · 3. haven't they · 4. aren't I · 5. shall we · 6. did they · 7. do you · 8. the keys are · 9. Can you tell me when it closes? · 10. It's hot, isn't it?
 </details>
 
+## 💪 Más práctica
+
+11. You're Ana, ___?
+12. He can't cook, ___?
+13. They'll come, ___?
+14. She went home, ___?
+15. Don't forget, ___?
+16. There's a problem, ___?
+17. Everyone left, ___?
+18. Cortés: *Is there a bank?* → Do you know…?
+19. Corrige: *Can you tell me where is he?*
+20. Traduce: *No te gusta, ¿no?*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. aren't you · 12. can he · 13. won't they · 14. didn't she · 15. will you · 16. isn't there · 17. didn't they · 18. Do you know if there is a bank? · 19. Can you tell me where he is? · 20. You don't like it, do you?
+</details>
+
 ## 🗣️ Ahora tú
 Confirma 6 cosas que crees saber de un amigo.
 

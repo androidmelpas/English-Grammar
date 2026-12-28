@@ -41,6 +41,25 @@
 1. obtain / receive · 2. request · 3. inform · 4. require · 5. however · 6. therefore · 7. buy · 8. help · 9. desacuerdo · 10. We apologise for the delay.
 </details>
 
+## 💪 Más práctica
+
+11. Formal de *help*
+12. Formal de *show*
+13. Formal de *enough*
+14. Formal de *about*
+15. Formal de *end*
+16. Informal de *commence*
+17. Informal de *inquire*
+18. Formal: *Can't wait to hear from you.*
+19. Formal: *Send me the file.*
+20. Cierre formal si no sabes el nombre
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. assist · 12. demonstrate · 13. sufficient · 14. regarding / concerning · 15. terminate / conclude · 16. start · 17. ask · 18. I look forward to hearing from you. · 19. Could you please send me the file? · 20. Yours faithfully
+</details>
+
 ## 🗣️ Ahora tú
 Escribe la misma queja en tono informal y formal.
 

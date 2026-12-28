@@ -42,6 +42,25 @@ Tras preposición siempre **-ing**. [Guía completa](../verbos/04-gerundio-infin
 1. to go · 2. driving · 3. to stay · 4. drawing · 5. seeing · 6. walking · 7. to lock · 8. smoking · 9. laughing · 10. I hope to see you soon.
 </details>
 
+## 💪 Más práctica
+
+11. I don't mind ___ (wait).
+12. He promised ___ (call).
+13. She finished ___ (eat).
+14. We hope ___ (see) you.
+15. Thanks for ___ (come).
+16. It's difficult ___ (explain).
+17. ___ (smoke) is bad for you.
+18. I forgot ___ (buy) bread, so there is none.
+19. Corrige: *I want that you help me.*
+20. Traduce: *Vale la pena verlo.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. waiting · 12. to call · 13. eating · 14. to see · 15. coming · 16. to explain · 17. Smoking · 18. to buy · 19. I want you to help me. · 20. It's worth seeing.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe sobre tus aficiones y planes.
 

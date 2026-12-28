@@ -45,6 +45,25 @@
 1. must · 2. might / may / could · 3. can't / couldn't · 4. should · 5. shouldn't · 6. needn't · 7. could · 8. managed · 9. He must have forgotten. · 10. You should have called.
 </details>
 
+## 💪 Más práctica
+
+11. She isn't here yet. She ___ have missed the bus. (quizá)
+12. The ground is white: it ___ have snowed.
+13. You ___ have seen him: he was abroad.
+14. I ___ have listened to you. I'm sorry.
+15. We ___ have booked: the place was empty.
+16. You ___ have been killed! (pudo pasar)
+17. Corrige: *You must have saw it.*
+18. Traduce: *No debiste decirlo.*
+19. Traduce: *Se habrá olvidado.*
+20. He ___ to open the window after several tries.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. might / may / could · 12. must · 13. can't / couldn't · 14. should · 15. needn't · 16. could · 17. You must have seen it. · 18. You shouldn't have said it. · 19. He/She must have forgotten. · 20. managed
+</details>
+
 ## 🗣️ Ahora tú
 Comenta un error famoso o propio con modales perfectos.
 

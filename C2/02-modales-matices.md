@@ -43,6 +43,25 @@
 1. might / could · 2. would · 3. well · 4. well · 5. shall · 6. Need · 7. dare · 8. dare · 9. No · 10. Don't you dare.
 </details>
 
+## 💪 Más práctica
+
+11. He ___ help laughing. (no podía evitar)
+12. You ___ have told me the shop was shut! (reproche)
+13. I ___ have known you'd be late.
+14. Who ___ it be at this hour?
+15. May you ___ (live) a long life.
+16. If you ___ insist, I'll stay. (énfasis)
+17. We ___ as well give up.
+18. *She can be very difficult* significa…
+19. *I could eat a horse* significa…
+20. Traduce: *Tenías que ser tú.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. couldn't · 12. might · 13. might / should · 14. can / could · 15. live · 16. must / will · 17. might · 18. a veces es difícil · 19. tengo mucha hambre · 20. It had to be you.
+</details>
+
 ## 🗣️ Ahora tú
 Reacciona a 5 situaciones con modales expresivos.
 

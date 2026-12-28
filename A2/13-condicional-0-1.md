@@ -43,6 +43,25 @@ El orden puede cambiar; si *if* va primero, lleva coma.
 1. melts · 2. studies · 3. will be · 4. Unless · 5. go · 6. No · 7. doesn't rain · 8. lose · 9. will tell · 10. If it rains, I'll stay at home.
 </details>
 
+## 💪 Más práctica
+
+11. If you ___ (mix) red and white, you get pink.
+12. If he calls, I ___ (tell) him.
+13. If you don't eat, you ___ (be) hungry.
+14. We'll miss the train unless we ___ (run).
+15. If it's sunny, ___ (go) to the beach. (propuesta)
+16. Corrige: *If I will see her, I'll say hi.*
+17. Traduce: *Si estudias, aprobarás.*
+18. Traduce: *¿Qué harás si llueve?*
+19. Plants die if they ___ (not / get) water.
+20. If she ___ (have) time, she may come.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. mix · 12. will tell · 13. will be · 14. run · 15. let's go · 16. If I see her, I'll say hi. · 17. If you study, you'll pass. · 18. What will you do if it rains? · 19. don't get · 20. has
+</details>
+
 ## 🗣️ Ahora tú
 Escribe 3 verdades generales y 3 situaciones posibles.
 

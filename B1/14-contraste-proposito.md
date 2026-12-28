@@ -45,6 +45,25 @@ Resultado: *so … that*, *such … that*.
 1. Although · 2. Despite · 3. because of / due to · 4. that · 5. such · 6. so · 7. of · 8. Although · 9. though · 10. Despite everything, I'm happy.
 </details>
 
+## 💪 Más práctica
+
+11. ___ he's rich, he isn't happy.
+12. ___ his money, he isn't happy.
+13. I stayed in ___ the weather.
+14. I stayed in ___ it was cold.
+15. He left early ___ that he could rest.
+16. It was ___ a long film that I slept.
+17. The bag was ___ heavy that I dropped it.
+18. Corrige: *In spite of he was ill, he came.*
+19. Traduce: *a pesar de estar cansado*
+20. Traduce: *para que puedas verlo*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. Although / Though · 12. Despite / In spite of · 13. because of · 14. because / as / since · 15. so · 16. such · 17. so · 18. Although he was ill, he came. · 19. despite being tired · 20. so that you can see it
+</details>
+
 ## 🗣️ Ahora tú
 Da tu opinión sobre las redes sociales usando 5 conectores.
 

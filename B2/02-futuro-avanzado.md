@@ -45,6 +45,25 @@
 1. about · 2. due · 3. bound / sure · 4. unlikely · 5. to · 6. was · 7. resigning · 8. They are likely to agree. · 9. would · 10. I was about to go out.
 </details>
 
+## 💪 Más práctica
+
+11. I ___ about to sleep when you rang.
+12. The report is ___ on Monday. (debe entregarse)
+13. Prices are ___ to rise. (probable)
+14. He's ___ to be late: he always is.
+15. The two leaders are ___ meet in May. (oficial)
+16. We ___ going to invite you, but we lost your number.
+17. Corrige: *She is likely that she wins.*
+18. Traduce: *Es poco probable que venga.*
+19. Traduce: *Estoy a punto de llorar.*
+20. The company is on the verge of ___ (collapse).
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. was · 12. due · 13. likely · 14. bound / sure · 15. to · 16. were · 17. She is likely to win. · 18. He's unlikely to come. · 19. I'm about to cry. · 20. collapsing
+</details>
+
 ## 🗣️ Ahora tú
 Haz 6 predicciones sobre la tecnología con estas formas.
 

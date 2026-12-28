@@ -42,6 +42,25 @@
 1. to · 2. so · 3. not · 4. one · 5. so · 6. has · 7. did · 8. to · 9. so · 10. She can swim but I can't.
 </details>
 
+## 💪 Más práctica
+
+11. *Can you come?* — I'd like ___ .
+12. *Has he failed?* — I'm afraid ___ .
+13. *Did she win?* — I don't think ___ .
+14. These shoes are worn out. I need new ___ .
+15. He promised to write but never did ___ .
+16. I can't swim, and ___ can Jo.
+17. She's been to Japan, and so ___ I.
+18. Elimina lo repetido: *I asked him to stop but he refused to stop.*
+19. Corrige: *I think yes.*
+20. Traduce: *Espero que sí.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. to · 12. so · 13. so · 14. ones · 15. so · 16. neither / nor · 17. have · 18. I asked him to stop but he refused (to). · 19. I think so. · 20. I hope so.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe un diálogo sin repetir verbos.
 

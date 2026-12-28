@@ -42,6 +42,25 @@ El **adjetivo** describe nombres; el **adverbio** describe verbos: *a slow car* 
 1. quickly · 2. happily · 3. well · 4. fast · 5. quietly · 6. delicious · 7. interested · 8. exciting · 9. hard · 10. I'm tired and the trip was tiring.
 </details>
 
+## 💪 Más práctica
+
+11. slow → adverbio
+12. careful → adverbio
+13. late → adverbio
+14. She dances ___ (beautiful).
+15. You sound ___ (happy).
+16. The lesson was ___ . (bored / boring)
+17. I was ___ by the news. (surprised / surprising)
+18. Corrige: *He drives dangerous.*
+19. Traduce: *Habla más despacio.*
+20. Traduce: *Ella trabaja duro.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. slowly · 12. carefully · 13. late · 14. beautifully · 15. happy · 16. boring · 17. surprised · 18. He drives dangerously. · 19. Speak more slowly. · 20. She works hard.
+</details>
+
 ## 🗣️ Ahora tú
 Describe cómo haces 5 actividades.
 

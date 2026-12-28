@@ -40,6 +40,25 @@
 1. was · 2. will · 3. will · 4. Man arrested · 5. Bank to cut rates · 6. crítica · 7. No, cortesía · 8. costumbre · 9. go · 10. I wanted to ask you something.
 </details>
 
+## 💪 Más práctica
+
+11. I ___ hoping you could lend me a hand.
+12. Boys ___ be boys.
+13. She ___ insist on paying, though I told her not to.
+14. *The train leaves at 6* usa presente porque es…
+15. Titular: *A minister has quit.*
+16. Titular: *Two people were injured.*
+17. *You will keep asking!* expresa…
+18. *What would you be wanting?* suena…
+19. Traduce con cortesía: *Me preguntaba si tendría un momento.*
+20. Traduce: *Será Juan.* (suposición)
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. was · 12. will · 13. would · 14. un horario · 15. Minister quits · 16. Two injured · 17. irritación · 18. muy cortés o dialectal · 19. I was wondering if you had a moment. · 20. That'll be Juan.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe 3 titulares y 3 peticiones muy corteses.
 

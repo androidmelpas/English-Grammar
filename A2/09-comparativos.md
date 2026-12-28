@@ -46,6 +46,25 @@ Igualdad: *as … as*. Inferioridad: *not as … as* o *less … than*.
 1. cheaper · 2. hotter · 3. easier · 4. the most beautiful · 5. the worst · 6. than · 7. as · 8. in · 9. more expensive · 10. It's the best book I've (ever) read.
 </details>
 
+## 💪 Más práctica
+
+11. Comparativo de *thin*
+12. Comparativo de *bad*
+13. Superlativo de *far*
+14. A plane is ___ (fast) than a train.
+15. This is ___ (boring) film of all.
+16. He isn't as strong ___ his brother.
+17. Corrige: *She is more young.*
+18. Traduce: *Soy mayor que tú.*
+19. Traduce: *Es menos caro.*
+20. August is ___ (hot) month of the year here.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. thinner · 12. worse · 13. the furthest / farthest · 14. faster · 15. the most boring · 16. as · 17. She is younger. · 18. I'm older than you. · 19. It's less expensive. / It isn't as expensive. · 20. the hottest
+</details>
+
 ## 🗣️ Ahora tú
 Compara tres ciudades que conozcas.
 

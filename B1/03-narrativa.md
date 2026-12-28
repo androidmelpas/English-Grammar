@@ -45,6 +45,25 @@ Conectores: *first, then, after that, suddenly, meanwhile, in the end*.
 1. was shining · 2. opened, screamed · 3. had left · 4. Suddenly · 5. During · 6. In the end · 7. used to · 8. would / used to · 9. While · 10. While I was sleeping, someone called.
 </details>
 
+## 💪 Más práctica
+
+11. It ___ (rain) when I left home that morning.
+12. I ___ (get) on the bus and ___ (sit) down.
+13. Then I realised I ___ (forget) my bag.
+14. ___ first, everything seemed normal.
+15. ___ that, we went for dinner.
+16. ___ the end of the film, she cried.
+17. Traduce: *De repente, oímos un grito.*
+18. Traduce: *Mientras tanto*
+19. Traduce: *Durante el viaje*
+20. Corrige: *Suddenly the phone was ringing and I was answering.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. was raining · 12. got, sat · 13. had forgotten · 14. At · 15. After · 16. At · 17. Suddenly, we heard a scream. · 18. Meanwhile · 19. During the trip / journey · 20. Suddenly the phone rang and I answered.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe una historia de 120 palabras.
 

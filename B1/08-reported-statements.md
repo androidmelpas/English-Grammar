@@ -46,6 +46,25 @@ Con introductor en pasado, el tiempo **retrocede**: present → past; past / pre
 1. liked · 2. was leaving · 3. had finished · 4. would help · 5. couldn't swim · 6. had seen · 7. told · 8. said · 9. there · 10. He/She told me he/she would come.
 </details>
 
+## 💪 Más práctica
+
+11. "I'm hungry." → She said she ___ hungry.
+12. "I can help." → He said he ___ help.
+13. "We went home." → They said they ___ home.
+14. "I'll phone tomorrow." → She said she would phone ___ .
+15. "I live here." → He said he lived ___ .
+16. Corrige: *She said me goodbye.*
+17. *say / tell*: He ___ a lie.
+18. *say / tell*: She ___ nothing.
+19. Traduce: *Dijo que estaba cansado.*
+20. Traduce: *Les dije la verdad.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. was · 12. could · 13. had gone · 14. the following / next day · 15. there · 16. She said goodbye to me. · 17. told · 18. said · 19. He said (that) he was tired. · 20. I told them the truth.
+</details>
+
 ## 🗣️ Ahora tú
 Resume una conversación que tuviste hoy.
 

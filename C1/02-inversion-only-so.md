@@ -39,6 +39,25 @@
 1. did · 2. did · 3. Had · 4. Should · 5. Were · 6. is · 7. was · 8. Had · 9. Only then did I realise. · 10. Were he to resign, we'd cope.
 </details>
 
+## 💪 Más práctica
+
+11. Only by working hard ___ you succeed.
+12. Not until 1990 ___ the law change.
+13. So fast ___ he run that nobody caught him.
+14. Should it ___ (rain), we'll move inside.
+15. Were it not ___ your help, I'd be lost.
+16. Had she ___ (ask), I would have agreed.
+17. Invierte: *If you should need a doctor, call.*
+18. Invierte: *The heat was so intense that we left.*
+19. Corrige: *Only then I knew.*
+20. Invierte: *If I had been there, I'd have stopped him.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. can / will · 12. did · 13. did · 14. rain · 15. for · 16. asked · 17. Should you need a doctor, call. · 18. So intense was the heat that we left. · 19. Only then did I know. · 20. Had I been there, I'd have stopped him.
+</details>
+
 ## 🗣️ Ahora tú
 Cuenta una anécdota con 3 inversiones.
 

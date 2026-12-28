@@ -45,6 +45,25 @@ Continuo: **had been + -ing** (duración previa).
 1. had … started · 2. had never flown · 3. had failed · 4. had gone · 5. had been waiting · 6. had · 7. would · 8. had left / left · 9. had seen · 10. When I arrived, they had already eaten.
 </details>
 
+## 💪 Más práctica
+
+11. When we got home, someone ___ (break) in.
+12. She ___ (not / eat) all day, so she was starving.
+13. ___ you ___ (be) there before that trip?
+14. I was wet because I ___ (walk) in the rain.
+15. He asked if I ___ (finish).
+16. By 2000 they ___ (sell) a million.
+17. Corrige: *He had already leave.*
+18. Traduce: *Nunca había volado.*
+19. Traduce: *Ya se habían ido.*
+20. After she ___ (read) it, she burnt it.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. had broken · 12. hadn't eaten · 13. Had … been · 14. had been walking · 15. had finished · 16. had sold · 17. He had already left. · 18. I had never flown. · 19. They had already gone / left. · 20. had read / read
+</details>
+
 ## 🗣️ Ahora tú
 Cuenta una vez que llegaste tarde a algo.
 

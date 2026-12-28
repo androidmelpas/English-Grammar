@@ -41,6 +41,25 @@
 1. may / might · 2. tend · 3. appear / seem · 4. arguably · 5. extent · 6. argued · 7. suggest · 8. presumably · 9. often / generally · 10. Phones may affect memory.
 </details>
 
+## 💪 Más práctica
+
+11. The figures ___ to indicate a change. (parecen)
+12. It is widely ___ that exercise helps.
+13. This may, to some ___, explain it.
+14. ___, this is the best option. (podría decirse)
+15. Children ___ to learn quickly. (tienden)
+16. Atenúa: *This causes cancer.*
+17. Atenúa: *Everyone hates Mondays.*
+18. Corrige: *It appears that to be true.*
+19. Traduce: *en gran medida*
+20. Traduce: *Cabría argumentar que…*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. seem / appear · 12. believed / accepted · 13. extent / degree · 14. Arguably · 15. tend · 16. This may cause cancer. · 17. Many people seem to dislike Mondays. · 18. It appears to be true. · 19. to a large extent · 20. It could be argued that…
+</details>
+
 ## 🗣️ Ahora tú
 Opina sobre un tema polémico con cautela.
 

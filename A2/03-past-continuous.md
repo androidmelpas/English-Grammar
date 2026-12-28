@@ -46,6 +46,25 @@
 1. was reading · 2. weren't listening · 3. Were … working · 4. cut, was cooking · 5. was snowing · 6. saw · 7. While · 8. when · 9. It was raining. · 10. were … doing
 </details>
 
+## 💪 Más práctica
+
+11. I ___ (drive) when I saw the accident.
+12. They ___ (play) all afternoon.
+13. ___ it ___ (rain) when you left?
+14. He ___ (not / pay) attention.
+15. She broke her leg while she ___ (ski).
+16. Corrige: *We was waiting.*
+17. When the teacher came in, we ___ (talk).
+18. Traduce: *¿Qué estabas haciendo?*
+19. Traduce: *No estaba durmiendo.*
+20. I ___ (walk) home when it ___ (start) to snow.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. was driving · 12. were playing · 13. Was … raining · 14. wasn't paying · 15. was skiing · 16. We were waiting. · 17. were talking · 18. What were you doing? · 19. I wasn't sleeping. · 20. was walking, started
+</details>
+
 ## 🗣️ Ahora tú
 Describe qué hacía cada persona de tu casa ayer a las 9 de la noche.
 

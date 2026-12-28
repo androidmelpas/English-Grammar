@@ -44,6 +44,25 @@ Con acción en curso: *must be + -ing*.
 1. must · 2. can't · 3. might / may / could · 4. must · 5. can't · 6. must · 7. might / may · 8. can't · 9. must · 10. He/She must be at work.
 </details>
 
+## 💪 Más práctica
+
+11. He didn't answer. He ___ be busy. (quizá)
+12. You've got five children? You ___ be busy! (seguro)
+13. That ___ be Jim: Jim is much taller.
+14. She ___ not know yet. (quizá no)
+15. They ___ be joking. (imposible)
+16. He's got a stethoscope: he ___ be a doctor.
+17. Traduce: *No puede ser.*
+18. Traduce: *Quizá esté durmiendo.*
+19. Corrige: *She must to be tired.*
+20. Where's Eva? — She ___ be studying, I'm sure.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. might / may / could · 12. must · 13. can't · 14. might / may · 15. can't · 16. must · 17. It can't be. · 18. He/She might be sleeping. · 19. She must be tired. · 20. must
+</details>
+
 ## 🗣️ Ahora tú
 Mira una foto y deduce 5 cosas.
 

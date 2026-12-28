@@ -45,6 +45,25 @@ Pregunta: *How long have you lived here?*
 1. for · 2. since · 3. since · 4. for · 5. have known · 6. have … been · 7. did … start · 8. worked · 9. came · 10. I've studied / I've been studying English for a year.
 </details>
 
+## 💪 Más práctica
+
+11. ___ ten minutes
+12. ___ Christmas
+13. ___ I was born
+14. How long ___ you ___ (have) that phone?
+15. They ___ (be) friends since school.
+16. I ___ (move) here in 2021.
+17. Corrige: *I am here since Monday.*
+18. Corrige: *When have you arrived?*
+19. Traduce: *Hace años que no le veo.*
+20. Traduce: *Trabajé allí tres meses.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. for · 12. since · 13. since · 14. have … had · 15. have been · 16. moved · 17. I've been here since Monday. · 18. When did you arrive? · 19. I haven't seen him for years. · 20. I worked there for three months.
+</details>
+
 ## 🗣️ Ahora tú
 Di desde cuándo haces 5 actividades.
 

@@ -46,6 +46,25 @@ Respuesta corta: *Yes, I did. / No, I didn't.*
 1. went · 2. bought · 3. ate · 4. He didn't come. · 5. Did you sleep well? · 6. did … go · 7. didn't have · 8. didn't · 9. made · 10. I didn't see you yesterday.
 </details>
 
+## 💪 Más práctica
+
+11. Past de *take*
+12. Past de *think*
+13. Past de *leave*
+14. Pregunta: *She bought a car.*
+15. Negativa: *We saw the sea.*
+16. Corrige: *I didn't knew.*
+17. Where ___ you born?
+18. Traduce: *¿Qué comiste?*
+19. Traduce: *Fui al cine.*
+20. He ___ (find) a wallet and ___ (give) it back.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. took · 12. thought · 13. left · 14. Did she buy a car? · 15. We didn't see the sea. · 16. I didn't know. · 17. were · 18. What did you eat? · 19. I went to the cinema. · 20. found, gave
+</details>
+
 ## 🗣️ Ahora tú
 Aprende 10 irregulares y cuenta un viaje con ellos.
 

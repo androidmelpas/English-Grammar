@@ -39,6 +39,25 @@ never, rarely, seldom, little, not only, no sooner… than, hardly… when, unde
 1. have · 2. does · 3. when · 4. than · 5. did · 6. Not only does she sing, but she also dances. · 7. On no account must you touch it. · 8. Never had I felt so tired. · 9. At no time did he admit it. · 10. Seldom do we see snow.
 </details>
 
+## 💪 Más práctica
+
+11. Never before ___ the city seen such a crowd.
+12. Not only ___ he rude, but he was also late.
+13. Under no circumstances ___ you to leave.
+14. Scarcely had she spoken ___ he interrupted.
+15. Only rarely ___ this happen.
+16. In no way ___ we responsible.
+17. Invierte: *We rarely eat out.*
+18. Invierte: *He had no sooner arrived than he left.*
+19. Corrige: *Little he knows.*
+20. Traduce con inversión: *Nunca mentiré.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. had · 12. was · 13. are · 14. when · 15. does · 16. are · 17. Rarely do we eat out. · 18. No sooner had he arrived than he left. · 19. Little does he know. · 20. Never will I lie.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe un anuncio formal de normas con 4 inversiones.
 

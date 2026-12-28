@@ -39,6 +39,25 @@ Negativa: *that he **not** go*. Pasiva: *that it **be** done*.
 1. leave · 2. be · 3. not drive · 4. have · 5. be postponed · 6. may · 7. may · 8. Suffice · 9. is · 10. I recommend that she attend.
 </details>
 
+## 💪 Más práctica
+
+11. The judge ordered that he ___ (be) released.
+12. It is vital that we ___ (not / delay).
+13. They asked that she ___ (attend) the meeting.
+14. I propose that the fee ___ (reduce).
+15. It's imperative that action ___ (take).
+16. If ___ be, we'll sell the car.
+17. So ___ it.
+18. Corrige (formal): *I insist that he apologises.*
+19. Traduce: *Pase lo que pase*
+20. Traduce: *Dicho sea en pocas palabras*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. be · 12. not delay · 13. attend · 14. be reduced · 15. be taken · 16. need · 17. be · 18. I insist that he apologise. · 19. Come what may · 20. Suffice it to say
+</details>
+
 ## 🗣️ Ahora tú
 Redacta 4 recomendaciones de un informe.
 

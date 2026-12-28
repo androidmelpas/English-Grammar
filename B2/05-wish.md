@@ -44,6 +44,25 @@
 1. were / was · 2. hadn't eaten · 3. would stop · 4. could · 5. stay · 6. didn't smoke · 7. left · 8. hurry · 9. hope · 10. I wish I knew the truth.
 </details>
 
+## 💪 Más práctica
+
+11. I wish we ___ (live) nearer. (ahora)
+12. I wish you ___ (be) there last night.
+13. I wish my neighbour ___ (stop) singing.
+14. If only I ___ (not / sell) that house!
+15. It's high time you ___ (get) a job.
+16. Would you rather ___ (eat) out?
+17. I'd rather he ___ (not / know).
+18. Corrige: *I wish I would be rich.*
+19. Traduce: *Ojalá pudiera ir.*
+20. Traduce: *Será mejor que te vayas.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. lived · 12. had been · 13. would stop · 14. hadn't sold · 15. got · 16. eat · 17. didn't know · 18. I wish I were rich. · 19. I wish I could go. · 20. You'd better go.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe 3 deseos sobre el presente y 3 arrepentimientos.
 

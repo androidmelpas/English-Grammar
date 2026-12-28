@@ -47,6 +47,25 @@
 1. much · 2. many · 3. a few · 4. a little · 5. few · 6. No · 7. luggage · 8. loaf · 9. is · 10. Give me some advice / a piece of advice.
 </details>
 
+## 💪 Más práctica
+
+11. How ___ money have you got?
+12. How ___ people came?
+13. There are only ___ eggs: two.
+14. I speak ___ French, enough to order food.
+15. a ___ of chocolate (tableta)
+16. a ___ of water
+17. Corrige: *many furnitures*
+18. Corrige: *Your hairs are long.*
+19. Traduce: *No tengo mucho tiempo.*
+20. Traduce: *una buena noticia*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. much · 12. many · 13. a few · 14. a little · 15. bar · 16. glass / bottle · 17. a lot of furniture · 18. Your hair is long. · 19. I don't have much time. · 20. a piece of good news
+</details>
+
 ## 🗣️ Ahora tú
 Describe lo que hay en tu nevera.
 

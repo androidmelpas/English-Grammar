@@ -45,6 +45,25 @@
 1. 've been studying · 2. has been running · 3. have … been learning · 4. 've drunk · 5. have known · 6. has been painting · 7. haven't been sleeping · 8. 've finished · 9. since · 10. I've been waiting for an hour.
 </details>
 
+## 💪 Más práctica
+
+11. She ___ (cook) all morning.
+12. I ___ (lose) my keys.
+13. How long ___ it ___ (snow)?
+14. We ___ (visit) five cities so far.
+15. My eyes hurt: I ___ (read) too much.
+16. He ___ (have) that car since May.
+17. Corrige: *I'm working here since June.*
+18. Traduce: *¿Qué has estado haciendo?*
+19. Traduce: *He escrito dos cartas.*
+20. They ___ (argue) for an hour and they're still at it.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. has been cooking · 12. have lost · 13. has … been snowing · 14. have visited · 15. 've been reading · 16. has had · 17. I've been working here since June. · 18. What have you been doing? · 19. I've written two letters. · 20. have been arguing
+</details>
+
 ## 🗣️ Ahora tú
 Di 5 cosas que llevas tiempo haciendo.
 

@@ -38,6 +38,25 @@ La posición y la puntuación cambian el significado.
 1. más de uno · 2. uno solo · 3. Having eaten, we cleared the table. · 4. When I was a child, my father taught me chess. · 5. No · 6. Sí · 7. prohibido · 8. no hace falta · 9. no fui / fui pero no para verlo · 10. Using a telescope, I saw a man.
 </details>
 
+## 💪 Más práctica
+
+11. *Visiting relatives can be boring.* dos lecturas
+12. *I saw her duck.* dos lecturas
+13. *No smoking seats* aclara
+14. Corrige: *Running for the bus, my hat fell off.*
+15. Corrige: *She served sandwiches to the children on paper plates.*
+16. *Only he loves her* significa…
+17. *He loves only her* significa…
+18. Guion: *a small business owner* (negocio pequeño)
+19. *I didn't take it because I needed money.* lecturas
+20. Corrige: *Born in Peru, Spanish is her first language.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. ir a visitarlos / los parientes de visita · 12. vi su pato / la vi agacharse · 13. No-smoking seats · 14. As I was running for the bus, my hat fell off. · 15. She served the children sandwiches on paper plates. · 16. nadie más la ama · 17. no ama a nadie más · 18. a small-business owner · 19. no lo cogí / lo cogí por otro motivo · 20. Born in Peru, she speaks Spanish as her first language.
+</details>
+
 ## 🗣️ Ahora tú
 Revisa un texto tuyo buscando ambigüedades.
 

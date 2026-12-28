@@ -36,6 +36,25 @@
 1. heavy · 2. strong · 3. disappointed / cold · 4. unlikely · 5. fully · 6. deeply · 7. fast / sound · 8. wide · 9. absolutely · 10. heavy / chain
 </details>
 
+## 💪 Más práctica
+
+11. ___ a mistake
+12. ___ a favour
+13. ___ a break
+14. ___ attention
+15. ___ a promise
+16. a ___ disappointment
+17. a ___ sleeper (de sueño profundo)
+18. ___ impossible
+19. Corrige: *do an effort*
+20. Traduce: *tráfico denso*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. make · 12. do · 13. take · 14. pay · 15. keep / make · 16. bitter · 17. heavy / sound · 18. absolutely / utterly · 19. make an effort · 20. heavy traffic
+</details>
+
 ## 🗣️ Ahora tú
 Anota 10 colocaciones de un artículo real.
 

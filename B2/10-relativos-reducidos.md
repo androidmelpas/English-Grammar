@@ -40,6 +40,25 @@
 1. whom · 2. which · 3. whom · 4. waiting · 5. made · 6. to leave · 7. why · 8. which · 9. Anyone wanting to come can. · 10. The house where / in which I was born.
 </details>
 
+## 💪 Más práctica
+
+11. The company for ___ I work is small.
+12. He has three cars, none of ___ works.
+13. The students, most of ___ passed, were happy.
+14. The man ___ (stand) by the door is my boss.
+15. The products ___ (sell) here are local.
+16. She's the only one ___ (know) the code.
+17. Reduce: *The bridge which was built in 1800 fell.*
+18. Corrige: *the hotel in that we stayed*
+19. Traduce: *la razón por la que llamo*
+20. Traduce: *lo cual me sorprendió*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. which · 12. which · 13. whom · 14. standing · 15. sold · 16. to know · 17. The bridge built in 1800 fell. · 18. the hotel in which we stayed · 19. the reason (why) I'm calling · 20. which surprised me
+</details>
+
 ## 🗣️ Ahora tú
 Describe tu ciudad con 5 relativos.
 

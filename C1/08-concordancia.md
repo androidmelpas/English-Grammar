@@ -44,6 +44,25 @@
 1. has · 2. have · 3. are · 4. is · 5. is · 6. are · 7. is · 8. is · 9. are · 10. is
 </details>
 
+## 💪 Más práctica
+
+11. Each of the rooms ___ a view. (have/has)
+12. The committee ___ (US) decided.
+13. Either you or I ___ wrong. (am/are)
+14. The cattle ___ grazing.
+15. Fifty dollars ___ too much.
+16. The quality of the products ___ improved.
+17. A lot of work ___ been done.
+18. Physics ___ hard.
+19. A lot of people ___ there.
+20. Corrige: *The people is angry.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. has · 12. has · 13. am · 14. are · 15. is · 16. has · 17. has · 18. is · 19. were / are · 20. The people are angry.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe 6 frases estadísticas.
 

@@ -47,6 +47,25 @@
 1. have seen · 2. Have … ridden · 3. yet · 4. just · 5. gone · 6. been · 7. written · 8. eaten · 9. lost · 10. I've already eaten.
 </details>
 
+## 💪 Más práctica
+
+11. Participio de *break*
+12. Participio de *speak*
+13. I ___ just ___ (make) coffee.
+14. ___ she ___ (finish) yet?
+15. We ___ never ___ (meet).
+16. Corrige: *He has went out.*
+17. Traduce: *¿Alguna vez has estado en Londres?*
+18. Traduce: *Todavía no he comido.*
+19. She ___ already ___ (see) it.
+20. Oh no! I ___ (forget) my keys.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. broken · 12. spoken · 13. have … made · 14. Has … finished · 15. have … met · 16. He has gone out. · 17. Have you ever been to London? · 18. I haven't eaten yet. · 19. has … seen · 20. 've forgotten
+</details>
+
 ## 🗣️ Ahora tú
 Escribe 5 cosas que has hecho y 5 que nunca has hecho.
 

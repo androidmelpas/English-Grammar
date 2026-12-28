@@ -40,6 +40,25 @@
 1. had been crying · 2. had been driving · 3. will have been working · 4. had known · 5. will have been · 6. had … been waiting · 7. had been studying · 8. will have been teaching · 9. hadn't been playing · 10. I had been looking for a job for two years.
 </details>
 
+## 💪 Más práctica
+
+11. He ___ (drink): I could smell it.
+12. By Friday I ___ (read) the whole book.
+13. By Friday I ___ (read) for a week.
+14. They ___ (wait) since dawn when the doors opened.
+15. She ___ (not / work) there long when she was promoted.
+16. How long ___ you ___ (drive) by midnight?
+17. I ___ (break) three plates before lunch.
+18. Corrige: *I had been knowing him for years.*
+19. Traduce: *Para junio llevaré un año aquí.*
+20. Traduce: *Había estado lloviendo.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. had been drinking · 12. will have read · 13. will have been reading · 14. had been waiting · 15. hadn't been working · 16. will … have been driving · 17. had broken · 18. I had known him for years. · 19. By June I'll have been here for a year. · 20. It had been raining.
+</details>
+
 ## 🗣️ Ahora tú
 Narra un logro explicando cuánto llevabas preparándolo.
 

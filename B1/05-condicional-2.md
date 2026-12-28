@@ -42,6 +42,25 @@
 1. had · 2. would get · 3. were · 4. would travel · 5. would · 6. didn't work · 7. could · 8. became · 9. will · 10. If I were rich, I wouldn't work.
 </details>
 
+## 💪 Más práctica
+
+11. If I ___ (know) her number, I'd call.
+12. If we lived in the country, we ___ (have) a dog.
+13. What ___ you ___ (say) if he asked you?
+14. If he ___ (not / be) so busy, he'd help.
+15. I'd buy it if it ___ (be) cheaper.
+16. Corrige: *If I would be you, I'd go.*
+17. Traduce: *Si pudiera, viajaría.*
+18. Traduce: *¿Dónde vivirías?*
+19. If I ___ (can) fly, I'd never drive.
+20. She might come if you ___ (ask) her.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. knew · 12. would have · 13. would … say · 14. weren't / wasn't · 15. were / was · 16. If I were you, I'd go. · 17. If I could, I'd travel. · 18. Where would you live? · 19. could · 20. asked
+</details>
+
 ## 🗣️ Ahora tú
 ¿Qué harías con un millón? 6 frases.
 

@@ -39,6 +39,25 @@ decide → decision · grow → growth · fail → failure · able → ability
 1. analysis · 2. arrival · 3. refusal · 4. strength · 5. availability · 6. in · 7. for · 8. growth · 9. discovery · 10. failure
 </details>
 
+## 💪 Más práctica
+
+11. destroy → nombre
+12. grow → nombre
+13. absent → nombre
+14. complex → nombre
+15. lose → nombre
+16. an impact ___ health
+17. a reason ___ concern
+18. Transforma: *Sales fell sharply.*
+19. Transforma: *They developed the drug.*
+20. Transforma: *Because the weather was severe*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. destruction · 12. growth · 13. absence · 14. complexity · 15. loss · 16. on · 17. for · 18. There was a sharp fall in sales. · 19. the development of the drug · 20. Due to the severity of the weather
+</details>
+
 ## 🗣️ Ahora tú
 Reescribe 3 frases coloquiales en estilo académico.
 

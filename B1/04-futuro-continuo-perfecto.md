@@ -41,6 +41,25 @@
 1. will be sleeping · 2. will have graduated · 3. 'll be having · 4. 'll have cooked · 5. by · 6. until · 7. Will … be going · 8. will be doing · 9. won't have finished · 10. By then I'll have finished.
 </details>
 
+## 💪 Más práctica
+
+11. Tomorrow at 10 I ___ (take) an exam.
+12. By next year we ___ (save) enough.
+13. They ___ (not / arrive) by noon.
+14. ___ you ___ (finish) by five?
+15. This time next month she ___ (work) in Berlin.
+16. By the time he ___ (come), we'll have eaten.
+17. Corrige: *I will have finish.*
+18. Traduce: *A las nueve estaré conduciendo.*
+19. Traduce: *Para el lunes lo habré hecho.*
+20. Wait here ___ I come back. (by / until)
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. will be taking · 12. will have saved · 13. won't have arrived · 14. Will … have finished · 15. will be working · 16. comes · 17. I will have finished. · 18. At nine I'll be driving. · 19. I'll have done it by Monday. · 20. until
+</details>
+
 ## 🗣️ Ahora tú
 Imagina tu vida dentro de 10 años.
 

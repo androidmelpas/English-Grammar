@@ -46,6 +46,25 @@ Negativa de *will*: **won't**.
 1. 'll · 2. are going to · 3. is going to · 4. 'm seeing · 5. starts · 6. won't · 7. finish · 8. Shall · 9. 'll stay · 10. I'm going to learn English.
 </details>
 
+## 💪 Más práctica
+
+11. I think she ___ (like) it.
+12. Watch out! You ___ drop it.
+13. A: *The phone's ringing.* B: *I ___ get it.*
+14. We ___ (fly) to Cancún on Friday: I have the tickets.
+15. The shop ___ (open) at 9 tomorrow.
+16. I promise I ___ (not / be) late.
+17. Before you ___ (go), call me.
+18. Corrige: *I'm going study.*
+19. Traduce: *¿Me ayudarás?*
+20. Traduce: *No voy a ir.*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. will like · 12. are going to · 13. 'll · 14. are flying · 15. opens · 16. won't be · 17. go · 18. I'm going to study. · 19. Will you help me? · 20. I'm not going to go.
+</details>
+
 ## 🗣️ Ahora tú
 Escribe tus planes para el próximo mes y 3 predicciones.
 

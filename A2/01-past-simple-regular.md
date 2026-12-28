@@ -48,6 +48,25 @@ Marcadores: *yesterday, last week, in 2019, two days ago*.
 1. walked · 2. danced · 3. carried · 4. planned · 5. played · 6. visited · 7. arrived · 8. tried · 9. /ɪd/ · 10. stopped, looked
 </details>
 
+## 💪 Más práctica
+
+11. Past: *study*
+12. Past: *rain*
+13. Past: *prefer*
+14. Corrige: *He stoped the car.*
+15. Traduce: *Ayer cociné.*
+16. Traduce: *Vivimos allí en 2015.*
+17. She ___ (open) the door and smiled.
+18. ¿Cómo suena la -ed de *worked*?
+19. ¿Y la de *needed*?
+20. I ___ (call) you an hour ago.
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. studied · 12. rained · 13. preferred · 14. He stopped the car. · 15. I cooked yesterday. · 16. We lived there in 2015. · 17. opened · 18. /t/ · 19. /ɪd/ · 20. called
+</details>
+
 ## 🗣️ Ahora tú
 Escribe 6 frases sobre tu último fin de semana.
 

@@ -45,6 +45,25 @@ Orden de frase afirmativa, sin *do* ni signo de interrogación.
 1. worked · 2. if / whether · 3. was · 4. to open · 5. not to shout · 6. to · 7. Could you tell me where the bank is? · 8. for · 9. had seen · 10. He/She asked me how old I was.
 </details>
 
+## 💪 Más práctica
+
+11. "Where is Tom?" → She asked where Tom ___ .
+12. "Are you coming?" → He asked if I ___ coming.
+13. "When did you arrive?" → She asked when I ___ .
+14. "Please wait." → He asked me ___ .
+15. "Don't be late." → She told us ___ late.
+16. Corrige: *I don't know where is it.*
+17. Corrige: *He asked me that if I was OK.*
+18. Traduce: *Me preguntó si hablaba inglés.*
+19. Traduce: *Le pedí que me ayudara.*
+20. Cortés: *What time is it?* → Do you know…?
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. was · 12. was · 13. had arrived · 14. to wait · 15. not to be · 16. I don't know where it is. · 17. He asked me if I was OK. · 18. He asked me if I spoke English. · 19. I asked him to help me. · 20. Do you know what time it is?
+</details>
+
 ## 🗣️ Ahora tú
 Cuenta una entrevista de trabajo en estilo indirecto.
 

@@ -44,6 +44,25 @@ Colocaciones: *raise concerns, reach a consensus, pose a threat, draw a conclusi
 1. investigate · 2. postpone · 3. draw · 4. pose · 5. reach · 6. conduct · 7. raise · 8. arisen · 9. heavily · 10. It should be noted / pointed out that…
 </details>
 
+## 💪 Más práctica
+
+11. Formal de *point out*
+12. Formal de *bring up*
+13. Formal de *carry on*
+14. Formal de *find out*
+15. Formal de *get rid of*
+16. to ___ an objective (alcanzar)
+17. to ___ a role (desempeñar)
+18. to ___ an experiment
+19. Corrige: *make a crime*
+20. Traduce: *tener en cuenta*
+
+<details>
+<summary>✅ Soluciones</summary>
+
+11. indicate / note · 12. raise · 13. continue · 14. discover / ascertain · 15. eliminate / dispose of · 16. achieve · 17. play · 18. conduct / carry out · 19. commit a crime · 20. to take into account
+</details>
+
 ## 🗣️ Ahora tú
 Escribe un correo formal de 80 palabras.
 
