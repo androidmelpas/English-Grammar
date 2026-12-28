@@ -6,7 +6,7 @@ Explicaciones en español, ejemplos en inglés, excepciones señaladas y ejercic
 
 | Nivel | Qué sabrás hacer | Teoría | Práctica |
 |---|---|---|---|
-| **A1** Principiante | Presentarte, describir, hablar de tu rutina | [Verbos](A1/01-verbos.md) · [Palabras](A1/02-nombres-y-determinantes.md) · [Frases](A1/03-frases-y-preposiciones.md) | [Ejercicios](A1/ejercicios.md) |
+| **A1** Principiante | Presentarte, describir, hablar de tu rutina | [**Curso de 18 lecciones**](A1/README.md) | [Examen final](A1/19-examen-final.md) |
 | **A2** Elemental | Contar el pasado, hacer planes, comparar | [Tiempos](A2/01-tiempos.md) · [Modales y comparativos](A2/02-modales-comparativos.md) · [Cantidad y frases](A2/03-cantidad-y-frases.md) | [Ejercicios](A2/ejercicios.md) |
 | **B1** Intermedio | Narrar, opinar, imaginar | [Tiempos](B1/01-tiempos.md) · [Condicionales y pasiva](B1/02-condicionales-pasiva.md) · [Estructuras](B1/03-estructuras.md) | [Ejercicios](B1/ejercicios.md) |
 | **B2** Intermedio alto | Argumentar con matices | [Tiempos](B2/01-tiempos.md) · [Condicionales, deseos y modales](B2/02-condicionales-modales.md) · [Estructuras](B2/03-estructuras.md) | [Ejercicios](B2/ejercicios.md) |
