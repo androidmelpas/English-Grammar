@@ -16,7 +16,7 @@
 | ❌ | ✅ |
 |---|---|
 | The man to who I spoke | The man to whom I spoke |
-| many of them are students, …, of them | …, many of whom are students |
+| I have two friends, both of them are chefs. | I have two friends, both of whom are chefs. |
 
 ## Ejemplos
 - *She was the first woman to fly there.*
