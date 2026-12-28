@@ -10,7 +10,7 @@ Explicaciones en español, ejemplos en inglés, excepciones señaladas y ejercic
 | **A2** Elemental | Contar el pasado, hacer planes, comparar | [**Curso de 14 lecciones**](A2/README.md) | [Examen final](A2/15-examen-final.md) |
 | **B1** Intermedio | Narrar, opinar, imaginar | [**Curso de 14 lecciones**](B1/README.md) | [Examen final](B1/15-examen-final.md) |
 | **B2** Intermedio alto | Argumentar con matices | [**Curso de 14 lecciones**](B2/README.md) | [Examen final](B2/15-examen-final.md) |
-| **C1** Avanzado | Escribir y hablar con registro formal | [Inversión y énfasis](C1/01-inversion-enfasis.md) · [Estructuras avanzadas](C1/02-estructuras-avanzadas.md) | [Ejercicios](C1/ejercicios.md) |
+| **C1** Avanzado | Escribir y hablar con registro formal | [**Curso de 10 lecciones**](C1/README.md) | [Examen final](C1/11-examen-final.md) |
 | **C2** Maestría | Precisión, estilo y naturalidad | [Gramática fina](C2/01-gramatica-fina.md) · [Estilo e idiomas](C2/02-estilo-e-idioms.md) | [Ejercicios](C2/ejercicios.md) |
 
 ## 🔤 Verbos

@@ -21,7 +21,7 @@
 | ❌ | ✅ |
 |---|---|
 | The life is short. | Life is short. |
-| She is in hospital. / in the hospital (visitante UK) | in hospital = ingresada |
+| He plays the football. | He plays football. |
 
 ## Ejemplos
 - *He's at school.* · *I went to the school to meet her teacher.*
